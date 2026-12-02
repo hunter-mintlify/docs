@@ -10,43 +10,30 @@
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
-      "this-is-a-new-testing-page",
-      "untitled-page",
-      "a-new-page-for-main",
-      "testing-page",
-      "trevors-page",
-      "neha-test-deactivate",
       {
-        "group": "folder",
+        "group": "Getting Started",
         "pages": [
-          "wow-new-page",
-          "making-a-new-page",
-          "samples/components-showcase-2",
-          {
-            "group": "Some other kinda things",
-            "pages": [
-              "a-nwe-page",
-              "samples/concept-overview",
-              "i-need-help"
-            ]
-          }
+          "index",
+          "quickstart"
         ]
       },
       {
         "group": "Samples",
         "pages": [
-          "samples/components-showcase",
-          "samples/guide-with-steps-2",
-          "mermaid-stuff",
-          "samples/components-showcase-2-2",
+          "samples/concept-overview",
           "samples/guide-with-steps",
           "samples/api-endpoint",
-          "samples/oranges",
-          "joij",
+          "samples/components-showcase",
+          "mermaid-stuff",
           "title-workspace-landing-description-a-slash-docs-style-landing-page-built-with-custom-css-react-components-and-a-custom-layout-mode-custom-export-const-sd-css-import-url-https-fonts-googleapis-com",
-          "doom",
-          "hihoi",
-          "bananas"
+          {
+            "group": "Copies",
+            "pages": [
+              "samples/components-showcase-2",
+              "samples/components-showcase-2-2",
+              "samples/guide-with-steps-2"
+            ]
+          }
         ]
       },
       {
@@ -54,7 +41,8 @@
         "pages": [
           "fun/dice-roller",
           "fun/docs-trivia",
-          "fun/coffee-calculator"
+          "fun/coffee-calculator",
+          "doom"
         ]
       },
       {
@@ -145,6 +133,13 @@
               "fruits/berries/strawberries",
               "fruits/berries/blueberries"
             ]
+          },
+          {
+            "group": "Other fruits",
+            "pages": [
+              "samples/oranges",
+              "bananas"
+            ]
           }
         ]
       },
@@ -181,17 +176,32 @@
         ]
       },
       {
-        "group": "Getting Started",
+        "group": "Misc",
         "pages": [
-          "index",
-          "quickstart"
-        ]
-      },
-      {
-        "group": "Royce",
-        "pages": [
-          "hey-guys",
-          "am-i-going-too-crazy"
+          {
+            "group": "Test pages",
+            "pages": [
+              "testing-page",
+              "this-is-a-new-testing-page",
+              "a-new-page-for-main",
+              "untitled-page",
+              "joij",
+              "wow-new-page",
+              "making-a-new-page",
+              "a-nwe-page",
+              "hihoi"
+            ]
+          },
+          {
+            "group": "Team pages",
+            "pages": [
+              "trevors-page",
+              "neha-test-deactivate",
+              "i-need-help",
+              "hey-guys",
+              "am-i-going-too-crazy"
+            ]
+          }
         ]
       }
     ],
