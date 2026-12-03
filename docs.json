@@ -275,7 +275,7 @@
     "surface": "neutral",
     "background": "/images/pet-greptile.gif"
   },
-  "description": "this is my personal docs!",
+  "description": "this is my personal docs! and some other things.",
   "background": {
     "image": "/images/monday.jpg",
     "decoration": "grid",
@@ -297,7 +297,7 @@
   },
   "fonts": {
     "family": "Raleway",
-    "weight": 500
+    "weight": 600
   },
   "icons": {
     "library": "lucide"
