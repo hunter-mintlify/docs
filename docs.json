@@ -10,7 +10,6 @@
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
-      "hello",
       {
         "group": "Getting Started",
         "pages": [
@@ -23,6 +22,7 @@
         "pages": [
           "samples/concept-overview",
           "samples/guide-with-steps",
+          "hello",
           "samples/api-endpoint",
           "samples/components-showcase",
           "mermaid-stuff",
