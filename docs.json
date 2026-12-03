@@ -275,7 +275,7 @@
     "surface": "neutral",
     "background": "/images/pet-greptile.gif"
   },
-  "description": "this is my personal docs! and some other things.",
+  "description": "this is my personal docs!",
   "background": {
     "image": "/images/monday.jpg",
     "decoration": "grid",
@@ -296,5 +296,8 @@
   },
   "icons": {
     "library": "lucide"
+  },
+  "banner": {
+    "content": "hello from webinar"
   }
 }
