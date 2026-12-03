@@ -290,11 +290,6 @@
       "description": "this page not here :("
     }
   },
-  "banner": {
-    "content": "woof woof woof woof",
-    "dismissible": true,
-    "type": "warning"
-  },
   "fonts": {
     "family": "Raleway",
     "weight": 600
