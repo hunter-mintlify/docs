@@ -1,0 +1,32 @@
+---
+title: "Snippets: render directly"
+description: "Every snippet here should render without an iframe when editor-zero-eval-snippets is on."
+---
+
+import Plain from '/snippets/flag-tests/plain.mdx';
+import Greeting from '/snippets/flag-tests/greeting.mdx';
+import JsxProp from '/snippets/flag-tests/jsx-prop.mdx';
+import Embed from '/snippets/flag-tests/embed.mdx';
+import Icons from '/snippets/flag-tests/icons.mdx';
+
+Expected: 0 snippet iframes.
+
+## Plain markup
+
+<Plain />
+
+## String props
+
+<Greeting name="Ada" plan="Pro" />
+
+## JSX-valued prop
+
+<JsxProp />
+
+## Iframe embed
+
+<Embed />
+
+## Icons
+
+<Icons />

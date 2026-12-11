@@ -11,6 +11,14 @@
   "navigation": {
     "pages": [
       {
+        "group": "Snippet tests",
+        "pages": [
+          "snippet-tests/direct",
+          "snippet-tests/after-c5",
+          "snippet-tests/always-iframe"
+        ]
+      },
+      {
         "group": "Getting Started",
         "pages": [
           "index",

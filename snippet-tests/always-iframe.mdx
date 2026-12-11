@@ -1,0 +1,17 @@
+---
+title: "Snippets: always in an iframe"
+description: "These must stay in the sandboxed iframe whatever the flag says."
+---
+
+import Counter from '/snippets/flag-tests/counter.mdx';
+import UnsafeLink from '/snippets/flag-tests/unsafe-link.mdx';
+
+Expected: 2 snippet iframes.
+
+## Interactive (useState and onClick)
+
+<Counter />
+
+## Unsafe URL (javascript:)
+
+<UnsafeLink />
